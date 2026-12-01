@@ -41,6 +41,10 @@ From `strategy/2026-11-08-lessons-learned.md`:
 - Stale AWS infrastructure identified in November 2026 was eliminated, removing about $12.59/month of AWS expense, or about $151.08/year at the October baseline.
 - November month-to-date baseline before cleanup: $3.11, of which about $2.16 was Compute and VPC-related costs.
 
+## Infrastructure payment methods
+
+- **Cloudflare R2 (E-CO object storage)** — payment set up December 1, 2026 by Sefunmi: R2 charges go to the business Relay Financial account, drawn on the **Operating Expenses ••••6888** sub-account. R2 (bucket `eco-uploads`) is the production storage backend for E-CO uploads, adopted per the platform architecture (S3/R2-compatible object storage) after Google Cloud Storage HMAC credentials proved defective on Google's side (five keys, two service accounts, all rejected with SignatureDoesNotMatch; support case pending). Expected cost at current scale is within the R2 free tier (10 GB storage); any charges will post to Operating Expenses and appear in the monthly Relay exports.
+
 ## How the books are tracked
 
 - Relay Financial, 14 sub-accounts kept separate for operations, expenses, tax, reserve, and label payouts.
