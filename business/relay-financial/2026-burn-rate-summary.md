@@ -43,7 +43,7 @@ From `strategy/2026-11-08-lessons-learned.md`:
 
 ## Infrastructure payment methods
 
-- **Cloudflare R2 (E-CO object storage)** — payment set up December 1, 2026 by Sefunmi: R2 charges go to the business Relay Financial account, drawn on the **Operating Expenses ••••6888** sub-account. R2 (bucket `eco-uploads`) is the production storage backend for E-CO uploads, adopted per the platform architecture (S3/R2-compatible object storage) after Google Cloud Storage HMAC credentials proved defective on Google's side (five keys, two service accounts, all rejected with SignatureDoesNotMatch; support case pending). Expected cost at current scale is within the R2 free tier (10 GB storage); any charges will post to Operating Expenses and appear in the monthly Relay exports.
+- **Cloudflare R2 (E-CO object storage)** — payment set up December 1, 2026 by Sefunmi: R2 charges go to the business Relay Financial account, drawn on the **Operating Expenses ••••6888** sub-account. R2 (bucket `eco-uploads`) is the production storage backend for E-CO uploads, adopted per the platform architecture (S3/R2-compatible object storage) after Google Cloud Storage HMAC credentials proved defective on Google's side (five keys, two service accounts, all rejected with SignatureDoesNotMatch; support case pending). Expected cost at current scale is within the R2 free tier (10 GB storage); any charges will post to Operating Expenses and appear in the monthly Relay exports. Cloudflare account sign-in: oluwaseunfunmi@architectureofhomosapiens.com (the business account; confirmed December 4, 2026).
 
 ## How the books are tracked
 
